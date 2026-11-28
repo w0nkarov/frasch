@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-28T07:56:16Z",
+  "updated": "2026-11-28T20:11:35Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "date": "2026-11-28T17:45:59Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "date": "2026-11-28T15:32:49Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "date": "2026-11-28T08:08:11Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -30,24 +48,6 @@
       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
       "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
       "date": "2026-11-27T15:09:40Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "date": "2026-11-27T15:00:10Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "date": "2026-11-27T14:22:06Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "date": "2026-11-27T11:49:34Z"
     }
   ]
 }
