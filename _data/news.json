@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-30T08:33:51Z",
+  "updated": "2026-12-01T02:20:54Z",
   "items": [
     {
-      "source": "the hacker news",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "date": "2026-11-30T05:46:07Z"
+      "source": "bleepingcomputer",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "date": "2026-11-30T23:16:29Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "date": "2026-11-29T15:16:42Z"
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "date": "2026-11-30T21:26:26Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "date": "2026-11-29T14:20:29Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "date": "2026-11-28T17:45:59Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "date": "2026-11-28T15:32:49Z"
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "date": "2026-11-30T20:18:59Z"
     },
     {
       "source": "the hacker news",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "date": "2026-11-28T08:08:11Z"
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "date": "2026-11-30T17:53:41Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "date": "2026-11-30T16:38:52Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "date": "2026-11-27T19:26:04Z"
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "date": "2026-11-30T16:20:14Z"
     },
     {
-      "source": "bleepingcomputer",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "date": "2026-11-27T18:57:42Z"
+      "source": "the hacker news",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "date": "2026-11-30T16:02:56Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "date": "2026-11-30T15:16:38Z"
     }
   ]
 }
