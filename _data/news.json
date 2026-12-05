@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-04T20:55:29Z",
+  "updated": "2026-12-05T07:56:08Z",
   "items": [
+    {
+      "source": "the hacker news",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "2026-12-05T05:55:22Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "2026-12-05T05:51:09Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "date": "2026-12-04T21:56:42Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -30,24 +48,6 @@
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
       "date": "2026-12-04T14:15:23Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "date": "2026-12-04T13:05:24Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "date": "2026-12-04T12:02:04Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "date": "2026-12-04T11:36:14Z"
     }
   ]
 }
