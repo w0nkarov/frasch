@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-06T07:42:00Z",
+  "updated": "2026-12-06T20:37:20Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "date": "2026-12-06T18:36:49Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "date": "2026-12-06T17:23:14Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "date": "2026-12-06T15:13:25Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -30,24 +48,6 @@
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "date": "2026-12-05T15:05:15Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "date": "2026-12-05T14:10:19Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "date": "2026-12-05T11:17:01Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "date": "2026-12-05T11:16:48Z"
     }
   ]
 }
