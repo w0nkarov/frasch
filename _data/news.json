@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-09T11:33:39Z",
+  "updated": "2026-12-10T03:12:17Z",
   "items": [
     {
       "source": "bleepingcomputer",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "date": "2026-12-09T11:00:00Z"
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "date": "2026-12-09T23:05:10Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "date": "2026-12-09T10:50:25Z"
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "date": "2026-12-09T20:57:15Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "date": "2026-12-09T09:44:22Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "date": "2026-12-09T09:00:37Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "date": "2026-12-09T08:25:38Z"
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "date": "2026-12-09T20:11:08Z"
     },
     {
       "source": "the hacker news",
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "date": "2026-12-09T07:04:21Z"
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "date": "2026-12-09T17:28:54Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "date": "2026-12-09T15:52:58Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "date": "2026-12-09T15:01:11Z"
     },
     {
       "source": "the hacker news",
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "date": "2026-12-09T06:42:54Z"
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "date": "2026-12-09T14:54:01Z"
     },
     {
       "source": "the hacker news",
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "date": "2026-12-09T06:22:36Z"
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "date": "2026-12-09T14:27:04Z"
     }
   ]
 }
