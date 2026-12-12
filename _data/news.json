@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-11T15:15:35Z",
+  "updated": "2026-12-12T09:40:30Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "date": "2026-12-11T20:16:48Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "date": "2026-12-11T19:28:28Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "date": "2026-12-11T18:20:25Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "date": "2026-12-11T17:48:35Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "date": "2026-12-11T17:30:58Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "date": "2026-12-11T17:09:20Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "date": "2026-12-11T16:41:37Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
       "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
       "date": "2026-12-11T15:01:11Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "date": "2026-12-11T13:37:18Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "date": "2026-12-11T12:40:00Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "date": "2026-12-11T12:00:03Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "date": "2026-12-11T10:58:58Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "date": "2026-12-11T09:34:17Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "date": "2026-12-11T09:19:37Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "date": "2026-12-11T08:23:15Z"
     }
   ]
 }
