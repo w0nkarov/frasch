@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-12T09:40:30Z",
+  "updated": "2026-12-13T04:33:33Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "date": "2026-12-12T17:50:56Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "date": "2026-12-12T15:16:54Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "date": "2026-12-12T14:10:19Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "date": "2026-12-12T11:48:35Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "date": "2026-12-12T10:53:27Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T10:10:06Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "date": "2026-12-12T09:44:28Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "date": "2026-12-11T20:16:48Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "date": "2026-12-11T19:28:28Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "date": "2026-12-11T18:20:25Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "date": "2026-12-11T17:48:35Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "date": "2026-12-11T17:30:58Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "date": "2026-12-11T17:09:20Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "date": "2026-12-11T16:41:37Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "date": "2026-12-11T15:01:11Z"
     }
   ]
 }
