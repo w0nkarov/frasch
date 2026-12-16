@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-16T08:38:39Z",
+  "updated": "2026-12-16T21:08:38Z",
   "items": [
     {
       "source": "bleepingcomputer",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "date": "2026-12-16T08:29:14Z"
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "date": "2026-12-16T20:46:03Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "date": "2026-12-16T07:19:18Z"
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "date": "2026-12-16T20:42:34Z"
     },
     {
       "source": "the hacker news",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "date": "2026-12-16T07:14:09Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "date": "2026-12-16T06:26:32Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "date": "2026-12-16T05:46:48Z"
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "date": "2026-12-16T19:26:51Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "date": "2026-12-15T20:53:52Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "date": "2026-12-15T20:00:03Z"
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "date": "2026-12-16T19:04:36Z"
     },
     {
       "source": "the hacker news",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "date": "2026-12-15T16:22:43Z"
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "date": "2026-12-16T18:49:03Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "date": "2026-12-16T18:15:05Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "date": "2026-12-16T17:00:55Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "date": "2026-12-16T16:56:17Z"
     }
   ]
 }
