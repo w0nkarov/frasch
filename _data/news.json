@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-17T13:16:52Z",
+  "updated": "2026-12-17T22:10:28Z",
   "items": [
     {
       "source": "bleepingcomputer",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "date": "2026-12-17T12:21:42Z"
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "2026-12-17T20:19:23Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "2026-12-17T19:48:21Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "date": "2026-12-17T11:19:46Z"
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "date": "2026-12-17T19:24:00Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "date": "2026-12-17T18:55:47Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "date": "2026-12-17T10:00:00Z"
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "date": "2026-12-17T17:32:37Z"
     },
     {
-      "source": "the hacker news",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "date": "2026-12-17T08:47:35Z"
+      "source": "bleepingcomputer",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "date": "2026-12-17T16:38:25Z"
     },
     {
-      "source": "the hacker news",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "date": "2026-12-17T08:36:28Z"
+      "source": "bleepingcomputer",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "date": "2026-12-17T15:29:51Z"
     },
     {
-      "source": "the hacker news",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "date": "2026-12-17T08:30:11Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "date": "2026-12-17T08:01:26Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "date": "2026-12-17T07:14:15Z"
+      "source": "bleepingcomputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "date": "2026-12-17T15:01:11Z"
     }
   ]
 }
