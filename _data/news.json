@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16T21:08:38Z",
+  "updated": "2026-12-17T05:59:11Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "date": "2026-12-17T01:34:34Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "date": "2026-12-16T22:32:21Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "date": "2026-12-16T21:37:40Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Resy dining reservation service taken offline after security incident",
@@ -30,24 +48,6 @@
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "date": "2026-12-16T18:49:03Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "date": "2026-12-16T18:15:05Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "date": "2026-12-16T17:00:55Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "date": "2026-12-16T16:56:17Z"
     }
   ]
 }
