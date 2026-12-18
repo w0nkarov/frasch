@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-18T05:30:07Z",
+  "updated": "2026-12-18T12:54:15Z",
   "items": [
     {
-      "source": "bleepingcomputer",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "date": "2026-12-17T20:19:23Z"
+      "source": "the hacker news",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "date": "2026-12-18T12:02:23Z"
     },
     {
       "source": "the hacker news",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "date": "2026-12-17T19:48:21Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "date": "2026-12-17T19:24:00Z"
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "date": "2026-12-18T11:37:38Z"
     },
     {
       "source": "the hacker news",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "date": "2026-12-17T18:55:47Z"
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "date": "2026-12-18T11:25:19Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "date": "2026-12-17T17:32:37Z"
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "date": "2026-12-18T11:24:48Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "date": "2026-12-18T11:13:35Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "date": "2026-12-17T16:38:25Z"
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "date": "2026-12-18T10:20:40Z"
     },
     {
       "source": "bleepingcomputer",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "date": "2026-12-17T15:29:51Z"
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "date": "2026-12-18T09:16:32Z"
     },
     {
-      "source": "bleepingcomputer",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "date": "2026-12-17T15:01:11Z"
+      "source": "the hacker news",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "date": "2026-12-18T08:56:08Z"
     }
   ]
 }
