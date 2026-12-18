@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-18T12:54:15Z",
+  "updated": "2026-12-18T22:05:34Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "date": "2026-12-18T21:11:31Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "date": "2026-12-18T20:12:09Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "date": "2026-12-18T19:54:51Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "2026-12-18T17:45:31Z"
+    },
+    {
+      "source": "the hacker news",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "2026-12-18T17:44:35Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "date": "2026-12-18T15:00:10Z"
+    },
     {
       "source": "the hacker news",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -12,42 +48,6 @@
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
       "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
       "date": "2026-12-18T11:37:38Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "date": "2026-12-18T11:25:19Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "date": "2026-12-18T11:24:48Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "date": "2026-12-18T11:13:35Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "date": "2026-12-18T10:20:40Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "date": "2026-12-18T09:16:32Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "date": "2026-12-18T08:56:08Z"
     }
   ]
 }
