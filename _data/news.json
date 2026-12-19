@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T12:21:16Z",
+  "updated": "2026-12-19T17:11:25Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "date": "2026-12-19T15:26:32Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "2026-12-19T15:17:34Z"
+    },
     {
       "source": "the hacker news",
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -36,18 +48,6 @@
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "date": "2026-12-18T20:12:09Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "date": "2026-12-18T19:54:51Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "date": "2026-12-18T17:45:31Z"
     }
   ]
 }
