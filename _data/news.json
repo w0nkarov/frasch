@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-18T22:05:34Z",
+  "updated": "2026-12-19T05:21:30Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "2026-12-18T22:41:27Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -42,12 +48,6 @@
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "date": "2026-12-18T12:02:23Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "date": "2026-12-18T11:37:38Z"
     }
   ]
 }
