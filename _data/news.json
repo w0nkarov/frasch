@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-20T21:41:33Z",
+  "updated": "2026-12-21T05:48:19Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "date": "2026-12-21T03:53:54Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -42,12 +48,6 @@
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "date": "2026-12-18T22:41:27Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "date": "2026-12-18T21:11:31Z"
     }
   ]
 }
