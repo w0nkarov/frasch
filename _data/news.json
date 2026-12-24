@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-23T23:05:19Z",
+  "updated": "2026-12-24T06:15:12Z",
   "items": [
+    {
+      "source": "the hacker news",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24T05:48:28Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -42,12 +48,6 @@
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
       "date": "2026-12-23T16:09:00Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "date": "2026-12-23T15:43:25Z"
     }
   ]
 }
