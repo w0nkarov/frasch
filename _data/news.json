@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T13:16:48Z",
+  "updated": "2026-12-26T21:56:57Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "2026-12-26T16:49:38Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "date": "2026-12-26T15:32:34Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "2026-12-26T14:31:40Z"
+    },
     {
       "source": "the hacker news",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -30,24 +48,6 @@
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "date": "2026-12-25T17:19:21Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "date": "2026-12-25T15:53:47Z"
-    },
-    {
-      "source": "bleepingcomputer",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "date": "2026-12-25T15:21:32Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "date": "2026-12-25T10:01:01Z"
     }
   ]
 }
