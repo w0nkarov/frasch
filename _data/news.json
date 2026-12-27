@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T13:28:06Z",
+  "updated": "2026-12-27T22:22:34Z",
   "items": [
+    {
+      "source": "bleepingcomputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "date": "2026-12-27T16:40:59Z"
+    },
+    {
+      "source": "bleepingcomputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "date": "2026-12-27T15:37:46Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -36,18 +48,6 @@
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "date": "2026-12-25T22:10:54Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "date": "2026-12-25T18:28:52Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "date": "2026-12-25T17:19:21Z"
     }
   ]
 }
