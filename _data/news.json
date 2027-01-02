@@ -1,6 +1,12 @@
 {
-  "updated": "2027-01-01T19:56:21Z",
+  "updated": "2027-01-02T06:35:22Z",
   "items": [
+    {
+      "source": "the hacker news",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "date": "2027-01-02T01:52:58Z"
+    },
     {
       "source": "bleepingcomputer",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -42,12 +48,6 @@
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
       "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
       "date": "2027-01-01T05:47:13Z"
-    },
-    {
-      "source": "the hacker news",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "date": "2027-01-01T02:03:26Z"
     }
   ]
 }
